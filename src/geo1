@@ -1,0 +1,13 @@
+public class geo1 {
+    public static void main(String[] args) {
+        String name = "Билимбай";   // текст (строка)
+        int age = 18;               // целое число
+        double height = 1.75;       // рост с запятой (метры)
+        boolean student = true;     // логическое значение: да/нет
+
+        System.out.println("Имя: " + name);
+        System.out.println("Возраст: " + age);
+        System.out.println("Рост: " + height + " м");
+        System.out.println("Студент? " + student);
+    }
+}
